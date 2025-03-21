@@ -1,0 +1,24 @@
+[
+  {
+    "chainID": 718199,
+    "confirmPeriodBlocks": 20,
+    "ethBridge": {
+      "bridge": "0xcBC8A6f71DBc93F44788F6652e081a047252833a",
+      "inbox": "0x9A504bd38139aFBa53F756a49522b77159e86F77",
+      "outbox": "0x424602EcE86b9fB1fE509F1Ba2603bEB9D82Dc34",
+      "rollup": "0x1D4c30e9542eA5136aD65C2943Cf82A6ae5593B4",
+      "sequencerInbox": "0xcCaff617Fed94F35D0b0Ab83701aC71b6cC11031"
+    },
+    "explorerUrl": "",
+    "isArbitrum": true,
+    "isCustom": true,
+    "name": "ArbL2",
+    "partnerChainID": 997,
+    "retryableLifetimeSeconds": 604800,
+    "nitroGenesisBlock": 0,
+    "nitroGenesisL1Block": 0,
+    "depositTimeout": 900000,
+    "chainId": 718199,
+    "parentChainId": 998
+  }
+]
